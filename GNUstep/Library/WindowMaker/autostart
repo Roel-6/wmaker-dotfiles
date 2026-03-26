@@ -1,0 +1,24 @@
+#!/bin/sh
+#
+# Place applications to be executed when WindowMaker is started here.
+# This should only be used for non-X applications or applications that
+# do not support session management. Other applications should be restarted
+# by the WindowMaker session restoring mechanism. For that, you should
+# either set SaveSessionOnExit=YES or select "Save Session" in the Workspace
+# submenu of the root menu when all applications you want started are
+# running.
+#
+# WindowMaker will wait until this script finishes, so if you run any
+# commands that take long to execute (like a xterm), put a ``&'' in the
+# end of the command line.
+#
+# This file must be executable.
+#
+xset r rate 200 35
+# wal -i /home/roel/Pictures/wallpaper/e-animoe/anime_42.jpg -o ~/.config/wmaker/scripts/walrefresh -l --saturate 0.5 --backend haishoku
+wal -R
+picom --config ~/.config/wmaker/picom/picom.conf -b &
+xgamma -rgamma 1 -ggamma 0.9 -bgamma 0.55
+vibrant-cli LVDS-1 1.3
+xset m 20/10 4
+

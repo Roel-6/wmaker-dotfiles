@@ -1,0 +1,73 @@
+{
+  FTitleColor = "#666666";
+  FrameBorderColor = "#b6b6b3";
+  MenuDisabledColor = "#999999";
+  IconTitleBack = "#ffe0e5";
+  PixmapPath = (
+    "/home/roel/GNUstep/Library/WindowMaker/Pixmaps",
+    "/home/roel/GNUstep/Library/WindowMaker/Backgrounds",
+    "/home/roel/GNUstep/Library/WindowMaker/CachedPixmaps",
+    "~/pixmaps",
+    "/usr/share/WindowMaker/Pixmaps",
+    "/usr/share/WindowMaker/Backgrounds",
+    "/usr/share/pixmaps"
+  );
+  HotCornerEdge = 2;
+  FTitleBack = (hgradient, white, pink);
+  ToggleKbdModeKey = None;
+  MiniwindowPreviewBalloons = YES;
+  ClipTitleFont = "Verdana:bold:pixelsize=10";
+  OpaqueResize = YES;
+  IconTitleFont = "Arial,sans serif:pixelsize=9";
+  MenuTextBack = (hgradient, pink4, black);
+  WindowPlacement = smart;
+  LargeDisplayFont = "Trebuchet MS,sans serif:pixelsize=24";
+  HotCornerDelay = 250;
+  IconificationStyle = flip;
+  CenterKey = None;
+  IconTitleColor = "#666666";
+  SingleClickLaunch = YES;
+  MenuTextColor = "#ffffff";
+  IconBack = (dgradient, "#be768c", "#fed1db");
+  AntialiasedText = YES;
+  MenuTitleColor = "#ffffff";
+  MenuTitleFont = "Trebuchet MS,sans serif:bold:pixelsize=12";
+  HotCorners = NO;
+  WorkspaceNameDisplayPosition = bottomright;
+  MoveTo6to12Head = None;
+  SmoothWorkspaceBack = YES;
+  WindowRelaunchKey = "Mod4+Return";
+  DbClickFullScreen = NO;
+  NoWindowOverDock = YES;
+  MenuTextFont = "Trebuchet MS,sans serif:pixelsize=12";
+  WorkspaceBack = (mdgradient, black, black, black, "#111133");
+  HighlightTextColor = "#000000";
+  MenuTitleBack = (hgradient, pink2, pink4);
+  EnforceIconMargin = YES;
+  AutoArrangeIcons = YES;
+  ClipTitleColor = "#ffffff";
+  MoveTo12to6Head = None;
+  HotCornerActions = (None, None, None, None);
+  HighlightColor = "#ffffff";
+  FrameFocusedBorderColor = "#b6b6b3";
+  WindowTitleFont = "Trebuchet MS,sans serif:weight=200:pixelsize=12";
+  CClipTitleColor = "#333333";
+  ResizebarBack = (hgradient, pink3, pink4);
+  IconPath = (
+    "/home/roel/GNUstep/Library/Icons",
+    "/home/roel/GNUstep/Library/WindowMaker/Pixmaps",
+    "/home/roel/GNUstep/Library/WindowMaker/CachedPixmaps",
+    "~/pixmaps",
+    "/usr/share/WindowMaker/Icons",
+    "/usr/share/WindowMaker/Pixmaps",
+    "/usr/share/pixmaps"
+  );
+  MiniPreviewSize = 168;
+  KbdModeLock = NO;
+  PTitleBack = (hgradient, pink, pink2);
+  UTitleColor = "#bebebe";
+  UTitleBack = (hgradient, pink3, pink4);
+  PTitleColor = "#bebebe";
+  CloseRootMenuByLeftOrRightMouseClick = NO;
+  FrameSelectedBorderColor = "#ffffff";
+}

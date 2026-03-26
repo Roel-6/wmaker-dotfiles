@@ -1,0 +1,91 @@
+{
+  FTitleColor = white;
+  FrameBorderColor = "#b6b6b3";
+  SelectCursor = (builtin, cross);
+  QuestionCursor = (builtin, question_arrow);
+  MenuDisabledColor = gray;
+  IconTitleBack = "rgb:18/2c/70";
+  FTitleBack = (
+    mhgradient,
+    "rgb:18/2c/70",
+    "rgb:18/2c/70",
+    "rgb:49/69/c7",
+    "rgb:79/a2/d0",
+    "rgb:96/d7/e7"
+  );
+  BottomLeftResizeCursor = (builtin, bottom_left_corner);
+  TopLeftResizeCursor = (builtin, top_left_corner);
+  ClipTitleFont = "Verdana:bold:pixelsize=10";
+  IconTitleFont = "Arial,sans serif:pixelsize=9";
+  MenuTextBack = (
+    mhgradient,
+    "rgb:18/2c/70",
+    "rgb:28/45/96",
+    "rgb:79/a2/d0",
+    "rgb:96/d7/e7"
+  );
+  LargeDisplayFont = "Trebuchet MS,sans serif:pixelsize=24";
+  ResizeCursor = (builtin, sizing);
+  TextCursor = (builtin, xterm);
+  TitleJustify = left;
+  IconTitleColor = white;
+  MenuTextColor = black;
+  IconBack = (
+    mdgradient,
+    "rgb:58/74/94",
+    "rgb:79/a2/d0",
+    "rgb:28/45/96",
+    "rgb:20/24/4a",
+    "rgb:20/24/4a"
+  );
+  MenuTitleColor = white;
+  MenuTitleFont = "Trebuchet MS,sans serif:bold:pixelsize=12";
+  WindowTitleExtendSpace = 0;
+  NormalCursor = (builtin, left_ptr);
+  ArrowCursor = (builtin, top_left_arrow);
+  MenuTextFont = "Trebuchet MS,sans serif:pixelsize=12";
+  WorkspaceBack = (tpixmap, BlueImage.jpeg, black);
+  VerticalResizeCursor = (builtin, sb_v_double_arrow);
+  HighlightTextColor = black;
+  MenuTitleBack = (
+    mhgradient,
+    "rgb:18/2c/70",
+    "rgb:79/a2/d0",
+    "rgb:28/45/96",
+    "rgb:18/2c/41"
+  );
+  ClipTitleColor = "rgb:79/96/cf";
+  TopRightResizeCursor = (builtin, top_right_corner);
+  WaitCursor = (builtin, watch);
+  HighlightColor = white;
+  FrameFocusedBorderColor = "#b6b6b3";
+  BottomRightResizeCursor = (builtin, bottom_right_corner);
+  WindowTitleFont = "Trebuchet MS,sans serif:bold:pixelsize=12";
+  CClipTitleColor = "rgb:61/61/61";
+  MoveCursor = (builtin, fleur);
+  ResizebarBack = (
+    mhgradient,
+    "rgb:18/2c/41",
+    "rgb:18/2c/41",
+    "rgb:08/18/38",
+    "rgb:28/3c/49",
+    "rgb:28/45/50"
+  );
+  MenuStyle = normal;
+  HorizontalResizeCursor = (builtin, sb_h_double_arrow);
+  FrameBorderWidth = 1;
+  PTitleBack = (hgradient, "rgb:08/18/38", "rgb:28/3c/49");
+  MenuTextExtendSpace = 0;
+  UTitleColor = "rgb:79/96/cf";
+  UTitleBack = (
+    mhgradient,
+    "rgb:18/2c/41",
+    "rgb:18/2c/41",
+    "rgb:08/18/38",
+    "rgb:28/3c/49",
+    "rgb:28/45/50"
+  );
+  PTitleColor = white;
+  MenuTitleExtendSpace = 0;
+  FrameSelectedBorderColor = "#ffffff";
+}

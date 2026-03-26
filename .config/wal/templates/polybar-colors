@@ -1,0 +1,9 @@
+[colors]
+background = #CC{color0.strip}
+background-alt = {color0}
+foreground = {color7}
+foreground-alt = {color7}
+primary = {color1}
+primary-alt = #CC{color1.strip}
+secondary = {color2}
+alert = {color3}

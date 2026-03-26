@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+
+xrdb -merge ~/.Xresources
+pidof st | xargs kill -s USR1
+rm -rf ~/.config/dunst
+rm ~/.config/cava/themes/pywal
+ln -sf ~/.cache/wal/roficolors/pywal.rasi ~/.config/rofi/colors/pywal.rasi
+ln -sf ~/.cache/wal/dunst ~/.config/dunst
+ln -sf ~/.cache/wal/picom/shadow.conf ~/.config/picom/shadow.conf
+ln -sf ~/.cache/wal/picom/wmshadow.conf ~/.config/wmaker/picom/shadow.conf
+ln -sf ~/.cache/wal/pywalcava ~/.config/cava/themes/pywal
+ln -sf ~/.cache/wal/gtk.css ~/.config/gtk-3.0/gtk.css
+ln -sf ~/.cache/wal/gtk.css ~/.config/gtk-4.0/gtk.css
+#rm ~/custom-homepage/bento/app.css
+#ln -sf ~/.cache/wal/appcolor.css ~/custom-homepage/bento/app.css
+#ln -sf `cat ~/.cache/wal/wal` ~/custom-homepage/bento/assets/background.jpg
+pkill dunst; setsid -f dunst
+pkill -USR1 cava
+
+# QUTE_BIN="$HOME/qute-py/.venv/bin/python3 -m qutebrowser"
+QUTE_BIN="qutebrowser"
+if pgrep -f "qutebrowser" > /dev/null; then
+    $QUTE_BIN ':config-source'
+fi
+
+#for server in /tmp/nvimsocket*; do
+#    [ -S "$server" ] && nvim --server "$server" --remote-send '<Esc>:colorscheme neopywal<CR>' &
+#done
+
+sleep 0.5
+notify-send "Wallpaper changed"

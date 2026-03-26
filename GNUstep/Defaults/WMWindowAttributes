@@ -1,0 +1,35 @@
+{
+  qutebrowser.qutebrowser = {
+    Icon = "/home/roel/.icons/Everforest/apps/64/qutebrowser.svg";
+  };
+  default.default = {
+    Icon = Jabber.png;
+  };
+  Drawer1.WMDrawer = {
+    Icon = 8.png_1;
+  };
+  Drawer0.WMDrawer = {
+    Icon = 3.png_15;
+  };
+  audacious.Audacious = {
+    Icon = 1.png;
+  };
+  thunar.Thunar = {
+    Icon = thunar.Thunar.xpm;
+  };
+  docker.Docker = {
+    Icon = "archlinux-logo.svg";
+  };
+  kdeconnectd.kdeconnect.daemon = {
+    Icon = kdeconnectd.kdeconnect.daemon.xpm;
+  };
+  Logo.WMDock = {
+    Icon = 5.png;
+  };
+  buttonmaker.buttonmaker = {
+    Icon = "archlinux-logo.svg";
+  };
+  Logo.WMClip = {
+    Icon = 3.png;
+  };
+}
